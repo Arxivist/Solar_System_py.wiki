@@ -4,4 +4,4 @@ The following algorithms were used in various versions of this project:
 
 Newton's laws of Gravitation
 
-Sympletic Euler method
+[Symplectic Euler](https://github.com/Arxivist/Solar_System_py/wiki/Sympletic-Euler) method
