@@ -1,0 +1,1 @@
+This is some info about the Symplectic Euler method of numerical integration
