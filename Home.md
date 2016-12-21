@@ -7,3 +7,5 @@ Newton's laws of [Gravitation](https://github.com/Arxivist/Solar_System_py/wiki/
 [Symplectic Euler](https://github.com/Arxivist/Solar_System_py/wiki/Sympletic-Euler) method
 
 Barnes-Hut N-body simulation
+
+Lambert's Problem
